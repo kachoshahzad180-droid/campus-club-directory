@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Club Directory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Campus Club Directory</h1>
+        <p>Discover, Connect and Join Your Favorite Campus Clubs</p>
+    </header>
+
+    <!-- Login Section -->
+    <section id="auth">
+        <h2>Student Login</h2>
+
+        <input type="email" id="email"
+        placeholder="Enter Email">
+
+        <input type="password" id="password"
+        placeholder="Enter Password">
+
+        <button id="loginBtn">Login</button>
+        <button id="signupBtn">Sign Up</button>
+    </section>
+
+    <!-- Main Dashboard -->
+    <main id="clubs" style="display:none;">
+
+        <h2>Welcome to Campus Clubs!</h2>
+
+        <p>Explore university clubs and become a member.</p>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <h3>Campus Clubs</h3>
+                <p>Explore different clubs</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>My Favorites</h3>
+                <p>Save your favorite clubs</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Join Requests</h3>
+                <p>Manage your club requests</p>
+            </div>
+        </div>
+
+        <h2>Available Campus Clubs</h2>
+
+        <div id="clubList" class="club-container">
+            <p>Loading clubs...</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Campus Club Directory</p>
+    </footer>
+
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
